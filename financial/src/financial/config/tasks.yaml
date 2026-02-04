@@ -1,0 +1,34 @@
+research_task:
+  description: >
+    Realiza una investigación exhaustiva sobre la empresa {company}. Enfócate en:
+    1. Estado y salud actual de la empresa
+    2. Desempeño histórico de la empresa
+    3. Principales desafíos y oportunidades
+    4. Noticias y eventos recientes
+    5. Perspectivas y posibles desarrollos futuros
+    
+    Asegúrate de organizar tus hallazgos en un formato estructurado con secciones claras.
+
+  expected_output: >
+    Un documento de investigación completo con secciones bien organizadas que cubran
+    todos los aspectos solicitados de {company}. Incluye datos específicos, cifras
+    y ejemplos relevantes.
+
+  agent: researcher
+
+analysis_task:
+  description: >
+    Analiza los resultados de la investigación y crea un informe completo sobre {company}.
+    Tu informe debe:
+    1. Comenzar con un resumen ejecutivo
+    2. Incluir toda la información clave de la investigación
+    3. Proporcionar un análisis profundo de tendencias y patrones
+    4. Ofrecer una perspectiva de mercado de la empresa, aclarando que no debe usarse para decisiones de inversión
+    5. Estar formateado de manera profesional, clara y fácil de leer, con títulos bien definidos
+  expected_output: >
+    Un informe profesional y pulido sobre {company} que presente los hallazgos de la investigación
+    junto con el análisis e interpretaciones adicionales. El informe debe estar bien estructurado,
+    con un resumen ejecutivo, secciones principales y una conclusión.
+  agent: reporting_analyst
+  context: [research_task]
+  output_file: output/report.md
